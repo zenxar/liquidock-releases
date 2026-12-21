@@ -5,5 +5,13 @@
     <link>https://github.com/zenxar/liquidock-releases</link>
     <description>Liquidock release feed</description>
     <language>en</language>
+    <item>
+      <title>Liquidock 1.0.2</title>
+      <pubDate>Mon, 21 Dec 2026 09:15:04 +0000</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zenxar/liquidock-releases/releases/download/v1.0.2/Liquidock.dmg" length="8588539" type="application/octet-stream" sparkle:edSignature="mx3W5dR2cV3De28xhTWSdrnVA+zg3/8HMPmm71XjyE2TG9SumN5zfXaZTuN0IxJhwVnev3FOAmDQ2bMakx7aDA==" />
+    </item>
   </channel>
 </rss>
